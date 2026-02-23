@@ -1,1 +1,16 @@
 # cs-305
+CS 305 Portfolio Reflection – Artemis Financial Project
+
+Artemis Financial is a financial services company that provides secure software solutions for its clients. The company required an application that could safely transmit and verify sensitive financial data. The main issue they wanted addressed was improving data security by protecting client information during transmission and ensuring the integrity of data using cryptographic techniques. The project focused on identifying vulnerabilities in the existing system and refactoring the application to include secure communication, encryption, and checksum verification.
+
+When conducting the vulnerability assessment, I did well in identifying weaknesses related to insecure communication, outdated dependencies, and insufficient data integrity verification. I used static analysis tools and manual code review to locate these risks. Coding securely is important because insecure software can lead to data breaches, financial loss, and damage to a company’s reputation. Secure coding adds value by protecting customer trust, ensuring regulatory compliance, and maintaining system reliability.
+
+One of the most challenging parts of the vulnerability assessment was understanding how different dependencies could introduce security risks. Reviewing dependency reports and interpreting vulnerability scores required careful attention. However, this process was also helpful because it showed how third-party libraries can impact overall system security and why regular monitoring is necessary.
+
+I increased layers of security by implementing HTTPS with a secure keystore, adding SHA-256 hashing for data integrity, and validating system dependencies. These measures provided encryption, authentication, and verification of transmitted data. In the future, I would continue using tools such as OWASP Dependency-Check, static code analyzers, and penetration testing frameworks to assess vulnerabilities and select appropriate mitigation techniques.
+
+To ensure the application remained functional and secure, I performed multiple rounds of testing after refactoring. This included compiling and running the program, validating endpoint responses, reviewing logs, and re-running vulnerability scans. I also verified that HTTPS connections and hashing functions worked correctly. These steps helped confirm that no new vulnerabilities were introduced during development.
+
+Several tools and practices used in this project will be valuable in future work. These include Maven dependency management, static analysis tools, secure certificate configuration, cryptographic hashing, and structured code review techniques. Following secure coding standards and documentation practices will also be beneficial for future software development projects.
+
+For future employers, I can demonstrate my ability to perform vulnerability assessments, implement secure communication, configure encryption, and document security improvements. The completed vulnerability assessment report and secure software practices report show that I can analyze real-world security risks and apply industry standards to resolve them. This project reflects my skills in secure software development, testing, and professional documentation.
